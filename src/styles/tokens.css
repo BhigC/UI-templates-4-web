@@ -1,0 +1,164 @@
+/* ==========================================================================
+   UI Templates 4 Web — Design Tokens
+   Dual-theme tactile palette, embossed bevel surfaces, tight display scale.
+   ========================================================================== */
+
+:root,
+[data-theme='light'] {
+  color-scheme: light;
+
+  /* Core surfaces */
+  --bg: #fafaf9;
+  --surface: #ffffff;
+  --s2: #f3f3f1;
+  --s3: #eaeae7;
+
+  /* Hairline borders */
+  --line: rgba(10, 10, 10, 0.08);
+  --line2: rgba(10, 10, 10, 0.15);
+
+  /* Ink & typography colors */
+  --tx: #0a0a0a;
+  --mu: #6a6a64;
+  --fa: #a5a59f;
+
+  /* Electric blue accent */
+  --cta: #0054ff;
+  --ctaH: #0043cc;
+  --ctaFg: #ffffff;
+  --priInk: #0054ff;
+  --priS: rgba(0, 84, 255, 0.06);
+  --priL: rgba(0, 84, 255, 0.2);
+
+  /* Semantic accents */
+  --gold: #d9a128;
+  --goldTx: #8a5e00;
+  --ok: #0f7b4f;
+  --wa: #8f5d00;
+  --er: #b4271c;
+
+  /* Glass surfaces */
+  --navBg: rgba(255, 255, 255, 0.78);
+  --dlgFace: rgba(255, 255, 255, 0.92);
+  --scrim: rgba(10, 10, 10, 0.36);
+
+  /* Tactile embossed neutral surface */
+  --emb: inset 0 0 0.4px 1.5px rgba(255, 255, 255, 0.55), inset 0 2px 0 #ffffff,
+    inset 0 -1px 0 rgba(10, 10, 10, 0.07);
+  --embHover: inset 0 0 0.4px 1.5px rgba(255, 255, 255, 0.75), inset 0 2px 0 #ffffff,
+    inset 0 -1px 0 rgba(10, 10, 10, 0.1);
+  --embPress: 0 0 0 1px rgba(10, 10, 10, 0.08), inset 0 1px 2px rgba(0, 0, 0, 0.12);
+  --embRim: 1px solid rgba(32, 32, 32, 0.12);
+  --embFace: #f5f5f2;
+  --embFaceHover: #ededeb;
+  --embFaceTx: #18181b;
+
+  /* Tactile embossed primary/deep surface */
+  --embDeep: inset 0 2px 0 rgba(255, 255, 255, 0.28), inset 0 -0.5px 2px rgba(0, 0, 0, 0.22);
+  --embDeepRim: 1px solid rgba(0, 67, 204, 0.65);
+  --navCtaBg: linear-gradient(180deg, #1a66ff 0%, #0054ff 100%);
+  --navCtaBgHover: linear-gradient(180deg, #0f5af0 0%, #0043cc 100%);
+  --navCtaTx: #ffffff;
+  --navCtaRim: 1px solid rgba(0, 67, 204, 0.6);
+
+  /* Sticker badge over hero primary CTA */
+  --stickerBg: #f3f3f1;
+  --stickerTx: #18181b;
+  --stickerRim: 1px solid rgba(10, 10, 10, 0.14);
+
+  /* Typography */
+  --sans: 'Geist', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
+  --mono: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Radii */
+  --rPill: 999px;
+  --rModal: 20px;
+  --rCard: 16px;
+  --rBtnLg: 14px;
+  --rMenu: 14px;
+  --rBtnMd: 12px;
+  --rMedia: 12px;
+  --rOption: 11px;
+  --rBtnSm: 10px;
+  --rField: 10px;
+  --rRow: 9px;
+  --rTip: 7px;
+  --rIcon: 6px;
+  --rKey: 5px;
+
+  /* Spacing */
+  --sp4: 4px;
+  --sp8: 8px;
+  --sp12: 12px;
+  --sp16: 16px;
+  --sp24: 24px;
+  --sp40: 40px;
+  --sp72: 72px;
+
+  /* Motion */
+  --ease: cubic-bezier(0.2, 0, 0, 1);
+  --mFast: 0.12s;
+  --mMenu: 0.16s;
+  --mDialog: 0.22s;
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  /* Core surfaces */
+  --bg: #0a0a0b;
+  --surface: #151517;
+  --s2: #1d1d20;
+  --s3: #27272b;
+
+  /* Hairline borders */
+  --line: rgba(255, 255, 255, 0.08);
+  --line2: rgba(255, 255, 255, 0.17);
+
+  /* Ink & typography colors */
+  --tx: #f7f7f8;
+  --mu: #92929a;
+  --fa: #5e5e67;
+
+  /* Electric blue accent */
+  --cta: #0054ff;
+  --ctaH: #0043cc;
+  --ctaFg: #ffffff;
+  --priInk: #4b84ff;
+  --priS: rgba(0, 84, 255, 0.16);
+  --priL: rgba(0, 84, 255, 0.36);
+
+  /* Semantic accents */
+  --gold: #e8b93f;
+  --goldTx: #e8b93f;
+  --ok: #3dcb8c;
+  --wa: #e2ab3a;
+  --er: #f26a60;
+
+  /* Glass surfaces */
+  --navBg: rgba(21, 21, 23, 0.78);
+  --dlgFace: rgba(21, 21, 23, 0.92);
+  --scrim: rgba(0, 0, 0, 0.62);
+
+  /* Tactile embossed neutral surface */
+  --emb: inset 0 0 0.4px 1.5px rgba(255, 255, 255, 0.06), inset 0 2px 0 rgba(255, 255, 255, 0.1);
+  --embHover: inset 0 0 0.4px 1.5px rgba(255, 255, 255, 0.09), inset 0 2.5px 0 rgba(255, 255, 255, 0.15);
+  --embPress: 0 0 0 1px rgba(255, 255, 255, 0.1), inset 0 1px 2px rgba(0, 0, 0, 0.45);
+  --embRim: 1px solid rgba(255, 255, 255, 0.11);
+  --embFace: #1d1d20;
+  --embFaceHover: #25252a;
+  --embFaceTx: #f7f7f8;
+
+  /* Tactile embossed primary/deep surface */
+  --embDeep: inset 0 2px 0 rgba(255, 255, 255, 0.25), inset 0 -0.5px 2px rgba(0, 0, 0, 0.35);
+  --embDeepRim: 1px solid rgba(75, 132, 255, 0.45);
+  --navCtaBg: linear-gradient(180deg, #ffffff 0%, #e6e6e2 100%);
+  --navCtaBgHover: linear-gradient(180deg, #ffffff 0%, #f2f2ef 100%);
+  --navCtaTx: #141416;
+  --navCtaRim: 1px solid rgba(255, 255, 255, 0.75);
+
+  /* Sticker badge over hero primary CTA */
+  --stickerBg: #1e1e22;
+  --stickerTx: #f7f7f8;
+  --stickerRim: 1px solid rgba(255, 255, 255, 0.16);
+}
